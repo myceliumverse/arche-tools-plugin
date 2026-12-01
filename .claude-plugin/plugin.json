@@ -1,7 +1,7 @@
 {
-  "name": "arche-duet",
+  "name": "arche-selio",
   "version": "0.1.0",
-  "description": "Run tools and skills on Arche Duet: locked-down runs, checked results and sealed receipts for every agent call — and /arche-skill to turn a rough idea into a tested, versioned skill by interview.",
+  "description": "Run tools and skills on Arche Selio: locked-down runs, checked results and sealed receipts for every agent call — and /arche-skill to turn a rough idea into a tested, versioned skill by interview.",
   "author": {
     "name": "Myceliumverse"
   },

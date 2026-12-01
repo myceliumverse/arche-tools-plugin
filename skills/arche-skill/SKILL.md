@@ -1,11 +1,11 @@
 ---
 name: arche-skill
-description: Create, change, test, publish, roll back or run an Arche Duet skill (a Skill Book in the Agentic Registry). Use when the person runs /arche-skill, pastes a rough skill, prompt or procedure and wants it made into an Arche Duet skill, asks to update, version, diff or roll back one, or asks to run one — or when a skill run's review has failed and needs settling. Interviews the person first; never publishes without their yes.
+description: Create, change, test, publish, roll back or run an Arche Selio skill (a Skill Book in the Agentic Registry). Use when the person runs /arche-skill, pastes a rough skill, prompt or procedure and wants it made into an Arche Selio skill, asks to update, version, diff or roll back one, or asks to run one — or when a skill run's review has failed and needs settling. Interviews the person first; never publishes without their yes.
 ---
 
 # /arche-skill — interview → Skill Book → test → approve → publish → run → learn
 
-An Arche Duet skill is a **Skill Book**: a small playbook kept in the **Agentic Registry**. It has requirements (`R-NN`), steps (`S-NN`), decisions (`D-NN` → `DD-NN`), directives (`DIR-NN`) and test cases (`T-NN`). Each version is a signed commit; nothing is ever overwritten.
+An Arche Selio skill is a **Skill Book**: a small playbook kept in the **Agentic Registry**. It has requirements (`R-NN`), steps (`S-NN`), decisions (`D-NN` → `DD-NN`), directives (`DIR-NN`) and test cases (`T-NN`). Each version is a signed commit; nothing is ever overwritten.
 
 ```
 paste ─► interview ─► Skill Book ─► create_skill (v1, draft) ─► test_skill ─► APPROVAL ─► publish_skill
@@ -13,7 +13,7 @@ paste ─► interview ─► Skill Book ─► create_skill (v1, draft) ─► 
           learn: update_skill + regression test ◄── review failed? ask the person ◄── run ◄────┘
 ```
 
-Needs the Arche Duet MCP server (`arche-duet`). Call `skill_guide` once per session: it returns the exact Skill Book shape, a complete example, and the check and directive kinds.
+Needs the Arche Selio MCP server (`arche-selio`). Call `skill_guide` once per session: it returns the exact Skill Book shape, a complete example, and the check and directive kinds.
 
 ## Principles
 
