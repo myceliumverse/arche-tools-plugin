@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "arche-duet": {
+      "type": "http",
+      "url": "${ARCHE_DUET_URL:-http://127.0.0.1:8787}/mcp"
+    }
+  }
+}
