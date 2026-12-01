@@ -1,0 +1,10 @@
+{
+  "name": "arche-tools",
+  "version": "0.0.0",
+  "description": "Run Myceliumverse spores, like ArchePdf, on Arche Tools: locked-down runs, checked results and sealed receipts for every agent call.",
+  "author": {
+    "name": "Myceliumverse"
+  },
+  "repository": "https://github.com/myceliumverse/arche-tools-plugin",
+  "license": "MIT"
+}
