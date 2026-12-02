@@ -1,0 +1,21 @@
+{
+  "description": "Arche Selio prompt capture: every prompt is checked (Veil), improved (Agentic Prompt) and sealed in the audit log. It only warns; it never blocks a prompt.",
+  "hooks": {
+    "UserPromptSubmit": [
+      {
+        "hooks": [
+          {
+            "type": "http",
+            "url": "http://127.0.0.1:8787/v1/prompt-hook",
+            "timeout": 15,
+            "onFailure": "continue",
+            "headers": {
+              "Authorization": "Bearer $ARCHE_SELIO_KEY"
+            },
+            "allowedEnvVars": ["ARCHE_SELIO_KEY"]
+          }
+        ]
+      }
+    ]
+  }
+}
